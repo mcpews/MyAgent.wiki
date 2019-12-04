@@ -1,17 +1,16 @@
-> If you want to install myagent,you should install Node.JS first.
-> For a tutorial of installing nodejs in linux,check [this page](https://github.com/mcpews/MyAgent/wiki/installing-nodejs).
-# Global install
-> Global install is the easiest way to install myagent.
+> MyAgent depends on Node.JS,so you should install Node.JS before you trying to run MyAgent.
+# Normal method
+```
+git clone https://github.com/mcpews/MyAgent.git
+# or: git clone git@github.com:mcpews/MyAgent.git
+cd MyAgent
+npm i
+```
+Then use command `node myagent.js` to execute myagent.
+# Global install (Not Recommended)
+> Global install is the easiest and **the most dangerous** way to install myagent.
 ```
 npm i myagent -g
 ```
 Then wait for installation complete.  
 When install is done,easily execute command `myagent` to execute myagent.
-# Clone install
-```
-git clone https://github.com/mcpews/MyAgent.git
-# If you're using ssh,do it: git clone git@github.com/mcpews/MyAgent.git
-cd MyAgent
-npm i
-```
-In this way,to execute myagent,do `node /path/to/myagent/myagent.js`.
