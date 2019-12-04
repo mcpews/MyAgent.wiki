@@ -1,16 +1,16 @@
-Server command is the command in MyAgent to control your myagent server,but not in client.
-## Commands List
+Server commands is the commands in MyAgent to control your myagent server,instead of connected clients.
+## Command List
 - `-listid`
 - `-kickid <Client ID>`
 - `-exit` Alias:`-bye`,`-quit`
 - `-reset` Alias:`-reboot`,`-reload`,`-restart`
 - `-repl`
-- Commands without `-` will execute in all clients.
+- Commands without `-` will be executed in all clients.
 ## Commands
 ### listid
 List all ids.
 ### kickid
-Kick a client that id you specified.
+Kick a client that id you specified.(Terminate connection)
 ### exit
 Terminate all ws clients,and then exit myagent.
 ### reset
